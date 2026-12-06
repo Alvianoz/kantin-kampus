@@ -8,3 +8,10 @@ def hitung_diskon(total):
 
 def total_bayar(total, diskon):
     return total - diskon
+
+if __name__ == "__main__":
+  print(hitung_diskon(60000))
+  print(hitung_diskon(50000))
+  print(hitung_diskon(40000))
+  print(hitung_diskon(20000))
+  print(total_bayar(60000, 6000))
